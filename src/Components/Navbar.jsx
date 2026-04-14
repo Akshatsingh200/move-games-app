@@ -9,10 +9,38 @@ function Navbar({ setSearch, setCategory }) {
       <h2>Movies & Games</h2>
 
       <ul className="nav-links">
-        <li onClick={() => { setCategory("all"); navigate("/"); }}>Home</li>
-        <li onClick={() => { setCategory("tv"); navigate("/"); }}>TV Shows</li>
-        <li onClick={() => { setCategory("movie"); navigate("/"); }}>Movies</li>
-        <li onClick={() => { setCategory("game"); navigate("/"); }}>Games</li>
+        <li
+          onClick={() => {
+            setCategory("all");
+            navigate("/");
+          }}
+        >
+          Home
+        </li>
+        <li
+          onClick={() => {
+            setCategory("tv");
+            navigate("/");
+          }}
+        >
+          TV Shows
+        </li>
+        <li
+          onClick={() => {
+            setCategory("movie");
+            navigate("/");
+          }}
+        >
+          Movies
+        </li>
+        <li
+          onClick={() => {
+            setCategory("game");
+            navigate("/");
+          }}
+        >
+          Games
+        </li>
       </ul>
 
       <div className="right">
