@@ -53,3 +53,21 @@ input::placeholder {
 input:focus {
   background: #333;
 }
+.right-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+button {
+  padding: 6px 12px;
+  background: #e50914;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: red;
+}

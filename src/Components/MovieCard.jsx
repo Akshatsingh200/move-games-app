@@ -11,10 +11,9 @@ function MovieCard(props) {
             ? movie.image.medium
             : "https://via.placeholder.com/150"
         }
-        alt="movie"
+        alt=""
       />
-
-      <p>{movie.name ? movie.name : "No Title"}</p>
+      <p>{movie.name}</p>
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import MovieCard from "./MovieCard";
 
-function MovieList(props) {
+function MovieList({ search, category }) {
   const [movies, setMovies] = useState([]);
 
   useEffect(() => {
@@ -10,10 +10,20 @@ function MovieList(props) {
       .then((data) => setMovies(data));
   }, []);
 
-  // simple filter
-  const filteredMovies = movies.filter((movie) =>
-    movie.name.toLowerCase().includes(props.search.toLowerCase()),
-  );
+  const filteredMovies = movies.filter((movie) => {
+    const name = movie.name || "";
+    const searchText = search || "";
+
+    const matchSearch = name.toLowerCase().includes(searchText.toLowerCase());
+
+    let matchCategory = true;
+
+    if (category === "tv") matchCategory = movie.type === "Scripted";
+    if (category === "movie") matchCategory = movie.type === "Animation";
+    if (category === "game") matchCategory = movie.type === "Game Show";
+
+    return matchSearch && matchCategory;
+  });
 
   return (
     <div className="movies">

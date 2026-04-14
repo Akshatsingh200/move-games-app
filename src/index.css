@@ -1,12 +1,32 @@
-/* Page background */
 body {
   margin: 0;
   background: #111;
-  font-family: Arial, sans-serif;
   color: white;
+  font-family: Arial;
 }
 
-/* Movies container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: black;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.right {
+  display: flex;
+  gap: 10px;
+}
+
 .movies {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -14,25 +34,24 @@ body {
   padding: 20px;
 }
 
-/* Movie card */
-.card {
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-/* Image */
 .card img {
   width: 100%;
-  border-radius: 8px;
 }
-
-/* Title */
-.card p {
+button {
+  padding: 8px 16px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
   font-size: 14px;
-  margin-top: 5px;
 }
 
-/* Hover effect */
-.card:hover {
-  transform: scale(1.1);
+input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #222;
+  color: white;
 }
