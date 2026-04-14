@@ -1,0 +1,38 @@
+/* Page background */
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Movies container */
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Movie card */
+.card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Title */
+.card p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: scale(1.1);
+}

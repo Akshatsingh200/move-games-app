@@ -1,0 +1,18 @@
+.card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* hover */
+.card:hover {
+  transform: scale(1.05);
+}
